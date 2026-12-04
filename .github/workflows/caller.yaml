@@ -1,6 +1,6 @@
 name: This is my caller
-on: 
-  workflow_dispatch:
+#on: 
+#  workflow_dispatch:
 jobs:
   learn-calling-remote-workflow:
     uses: ./.github/workflows/reusable-workflow.yaml
