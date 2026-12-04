@@ -1,4 +1,4 @@
-name: Learn run_number
+name: Learn run_number with Offset
 on: workflow_dispatch
 jobs:
   learn-run_number:
