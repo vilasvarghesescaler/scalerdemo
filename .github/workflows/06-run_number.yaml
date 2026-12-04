@@ -1,0 +1,13 @@
+name: Learn run_number
+on: workflow_dispatch
+jobs:
+  learn-run_number:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate and store a dynamic number
+        run: |
+          echo "Git run number - ${{github.run_number}}"
+          DYNAMIC_VERSION="v2.0.${{github.run_number}}"
+          echo "MY_VERSION=$DYNAMIC_VERSION" >> $GITHUB_ENV
+      - name: Use variable
+        run: echo "The version is $MY_VERSION"
