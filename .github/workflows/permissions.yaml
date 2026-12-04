@@ -1,4 +1,4 @@
-name: Learn run_number
+name: Read permission-1
 on: workflow_dispatch
 permissions: 
   contents: read
