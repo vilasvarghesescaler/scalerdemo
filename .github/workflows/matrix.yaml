@@ -1,0 +1,13 @@
+name: Learn Matrix
+on: [push, workflow_dispatch]
+jobs:
+  learn_matrix:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.11', '3.12', '3.13']
+    steps:
+    - name: Setup python version ${{ matrix.python-version }}
+      uses: actions/setup-python@v7
+      with:
+        python-version: ${{ matrix.python-version }}
