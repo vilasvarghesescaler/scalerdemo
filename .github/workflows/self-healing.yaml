@@ -1,0 +1,17 @@
+name: Self Healing or Rollback demo
+on: workflow_dispatch
+jobs:
+  deploy-me:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Deploy Application
+        run: |
+          echo "Attempting to deploy appliation"
+          sleep 5
+          echo "Deployment failed"
+          exit 1
+      - name: Rollback only if there is a failure
+        if: failure()
+        run: |
+          echo "Deployment failed - triggering rollback"
+          echo "Rollback successful"
