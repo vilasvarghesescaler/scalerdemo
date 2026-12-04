@@ -1,5 +1,5 @@
 name: Learn Matrix
-on: [push, workflow_dispatch]
+#on: [push, workflow_dispatch]
 jobs:
   learn_matrix:
     runs-on: ubuntu-latest
